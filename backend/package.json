@@ -1,0 +1,18 @@
+{
+  "name": "marketpulse-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "db:migrate": "node scripts/run-sql-files.js database/migrations",
+    "db:seed": "node scripts/run-sql-files.js database/seeds"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
